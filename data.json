@@ -1,6 +1,6 @@
 {
-  "today": "2027-01-01",
-  "prev": "2026-12-31",
+  "today": "2027-01-02",
+  "prev": "2027-01-01",
   "surge_gap": 4,
   "categories": [
     {
@@ -12,6 +12,523 @@
     "all": {
       "books": [
         {
+          "isbn": "싯다르타",
+          "title": "싯다르타",
+          "author": "헤르만 헤세",
+          "pub": "민음사",
+          "kyobo_paper": {
+            "t": 1,
+            "pid": "S000000620195",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "kyobo_ebook": {
+            "t": 10,
+            "pid": "E000003091058",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "싯다르타"
+        },
+        {
+          "isbn": "서늘한대화",
+          "title": "서늘한 대화",
+          "author": "정재승",
+          "pub": "어크로스",
+          "kyobo_paper": {
+            "t": 2,
+            "pid": "S000221565159",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "kyobo_ebook": {
+            "t": 14,
+            "pid": "E000013756342",
+            "ship": "",
+            "p": null
+          },
+          "yes24_ebook": {
+            "t": 15,
+            "pid": "199519789",
+            "ship": "",
+            "p": 3
+          },
+          "hkey": "서늘한대화"
+        },
+        {
+          "isbn": "2027큰별쌤최태성의한국사능력검정시험심화123급개념서상",
+          "title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서(상)",
+          "author": "최태성",
+          "pub": "비상교육",
+          "kyobo_paper": {
+            "t": 3,
+            "pid": "S000222086107",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "2027큰별쌤최태성의한국사능력검정시험심화123급개념서상"
+        },
+        {
+          "isbn": "2027큰별쌤최태성의한국사능력검정시험심화123급개념서하",
+          "title": "2027 큰별쌤 최태성의 한국사능력검정시험 심화(1, 2, 3급) 개념서(하)",
+          "author": "최태성",
+          "pub": "비상교육",
+          "kyobo_paper": {
+            "t": 4,
+            "pid": "S000222086118",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "2027큰별쌤최태성의한국사능력검정시험심화123급개념서하"
+        },
+        {
+          "isbn": "모순",
+          "title": "모순",
+          "author": "양귀자",
+          "pub": "쓰다",
+          "kyobo_paper": {
+            "t": 5,
+            "pid": "S000001632467",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "모순"
+        },
+        {
+          "isbn": "나는당신이빈틈없이행복했으면좋겠습니다",
+          "title": "나는 당신이 빈틈없이 행복했으면 좋겠습니다",
+          "author": "이혁",
+          "pub": "새벽녘",
+          "kyobo_paper": {
+            "t": 6,
+            "pid": "S000220923380",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "나는당신이빈틈없이행복했으면좋겠습니다"
+        },
+        {
+          "isbn": "처음읽는삼국지6적벽대전",
+          "title": "처음 읽는 삼국지 6: 적벽 대전",
+          "author": "이문열",
+          "pub": "미래엔아이세움",
+          "kyobo_paper": {
+            "t": 7,
+            "pid": "S000222290735",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "처음읽는삼국지6적벽대전"
+        },
+        {
+          "isbn": "세네카오늘을빼앗기고있는당신에게",
+          "title": "세네카, 오늘을 빼앗기고 있는 당신에게",
+          "author": "세네카",
+          "pub": "논픽션",
+          "kyobo_paper": {
+            "t": 8,
+            "pid": "S000220308313",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "세네카오늘을빼앗기고있는당신에게"
+        },
+        {
+          "isbn": "흔한남매24",
+          "title": "흔한남매 24",
+          "author": "흔한남매",
+          "pub": "미래엔아이세움",
+          "kyobo_paper": {
+            "t": 9,
+            "pid": "S000222178916",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "흔한남매24"
+        },
+        {
+          "isbn": "예약판매가호",
+          "title": "예약판매가호",
+          "author": "무라카미 하루키",
+          "pub": "문학동네",
+          "kyobo_paper": {
+            "t": 10,
+            "pid": "S000221505184",
+            "ship": "1/8(금) 출고예정",
+            "p": null
+          },
+          "hkey": "예약판매가호"
+        },
+        {
+          "isbn": "한국사이상현상연구원일반판",
+          "title": "한국사 이상현상 연구원(일반판)",
+          "author": "최인서",
+          "pub": "다이브",
+          "kyobo_paper": {
+            "t": 11,
+            "pid": "S000220693844",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "한국사이상현상연구원일반판"
+        },
+        {
+          "isbn": "공부의종말",
+          "title": "공부의 종말",
+          "author": "로랑 알렉상드르 외",
+          "pub": "부키",
+          "kyobo_paper": {
+            "t": 12,
+            "pid": "S000221875921",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "공부의종말"
+        },
+        {
+          "isbn": "고슴도치딜레마",
+          "title": "고슴도치 딜레마",
+          "author": "아르투어 쇼펜하우어",
+          "pub": "떠오름(RISE)",
+          "kyobo_paper": {
+            "t": 13,
+            "pid": "S000222164218",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "kyobo_ebook": {
+            "t": 20,
+            "pid": "E000013939934",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "고슴도치딜레마"
+        },
+        {
+          "isbn": "트렌드코리아2027",
+          "title": "트렌드 코리아 2027",
+          "author": "김난도 외",
+          "pub": "미래의창",
+          "kyobo_paper": {
+            "t": 14,
+            "pid": "S000221151022",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "트렌드코리아2027"
+        },
+        {
+          "isbn": "데미안",
+          "title": "데미안",
+          "author": "헤르만 헤세",
+          "pub": "민음사",
+          "kyobo_paper": {
+            "t": 15,
+            "pid": "S000000620181",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "데미안"
+        },
+        {
+          "isbn": "브람스를좋아하세요",
+          "title": "브람스를 좋아하세요",
+          "author": "프랑수아즈 사강",
+          "pub": "민음사",
+          "kyobo_paper": {
+            "t": 16,
+            "pid": "S000000620316",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "브람스를좋아하세요"
+        },
+        {
+          "isbn": "2027큰별쌤최태성의기출500제한국사능력검정시험심화123급",
+          "title": "2027 큰별쌤 최태성의 기출500제 한국사능력검정시험 심화(1, 2, 3급)",
+          "author": "최태성",
+          "pub": "비상교육",
+          "kyobo_paper": {
+            "t": 17,
+            "pid": "S000222086159",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "2027큰별쌤최태성의기출500제한국사능력검정시험심화123급"
+        },
+        {
+          "isbn": "마음의어휘력",
+          "title": "마음의 어휘력",
+          "author": "조아란 외",
+          "pub": "페이지2북스",
+          "kyobo_paper": {
+            "t": 18,
+            "pid": "S000220636999",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "마음의어휘력"
+        },
+        {
+          "isbn": "처음읽는그리스로마신화16운명을건전쟁",
+          "title": "처음 읽는 그리스 로마 신화 16: 운명을 건 전쟁",
+          "author": "최설희",
+          "pub": "미래엔아이세움",
+          "kyobo_paper": {
+            "t": 19,
+            "pid": "S000222244680",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "처음읽는그리스로마신화16운명을건전쟁"
+        },
+        {
+          "isbn": "감정을다스리면인생이달라진다",
+          "title": "감정을 다스리면 인생이 달라진다",
+          "author": "데이비드 J. 리버만",
+          "pub": "북파머스",
+          "kyobo_paper": {
+            "t": 20,
+            "pid": "S000221889605",
+            "ship": "오늘(토) 도착",
+            "p": null
+          },
+          "hkey": "감정을다스리면인생이달라진다"
+        },
+        {
+          "isbn": "입이트이는영어ebs방송교재2027년1월",
+          "title": "입이 트이는 영어 (EBS 방송교재 2027년 1월)",
+          "author": "이현석 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 1,
+            "pid": "E000013995815",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "입이트이는영어ebs방송교재2027년1월"
+        },
+        {
+          "isbn": "powerenglishebs방송교재2027년1월",
+          "title": "POWER ENGLISH (EBS 방송교재 2027년 1월)",
+          "author": "크리스틴 조 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 2,
+            "pid": "E000013995794",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "powerenglishebs방송교재2027년1월"
+        },
+        {
+          "isbn": "매일성경개역개정2027년12월호마태복음120장",
+          "title": "매일성경[개역개정] 2027년 1-2월호(마태복음 1-20장)",
+          "author": "성서유니온 편집부 저자 지음",
+          "pub": "성서유니온",
+          "kyobo_ebook": {
+            "t": 3,
+            "pid": "E000013945927",
+            "ship": "",
+            "p": null
+          },
+          "yes24_ebook": {
+            "t": 2,
+            "pid": "204007754",
+            "ship": "",
+            "p": 8
+          },
+          "hkey": "매일성경개역개정2027년12월호마태복음120장"
+        },
+        {
+          "isbn": "해리포터와마법사의돌harrypotterandthephilosophersstone",
+          "title": "해리 포터와 마법사의 돌: Harry Potter and the Philosopher's Stone",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 4,
+            "pid": "E000003043653",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와마법사의돌harrypotterandthephilosophersstone"
+        },
+        {
+          "isbn": "easyenglishebs방송교재2027년1월",
+          "title": "EASY ENGLISH (EBS 방송교재 2027년 1월)",
+          "author": "이보영 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 5,
+            "pid": "E000013995719",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "easyenglishebs방송교재2027년1월"
+        },
+        {
+          "isbn": "매일성경순2027년12월호마태복음120장",
+          "title": "매일성경 순 2027년 1-2월호(마태복음 1-20장)",
+          "author": "성서유니온 편집부 저자 지음",
+          "pub": "성서유니온",
+          "kyobo_ebook": {
+            "t": 6,
+            "pid": "E000013945928",
+            "ship": "",
+            "p": null
+          },
+          "yes24_ebook": {
+            "t": 11,
+            "pid": "204007775",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "매일성경순2027년12월호마태복음120장"
+        },
+        {
+          "isbn": "법련1월호2027년",
+          "title": "법련 1월호(2027년)",
+          "author": "화광신문사 출판국 법련부編 지음",
+          "pub": "화광신문사",
+          "kyobo_ebook": {
+            "t": 7,
+            "pid": "E000013988861",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "법련1월호2027년"
+        },
+        {
+          "isbn": "중급일본어ebs방송교재2027년1월",
+          "title": "중급 일본어 (EBS 방송교재 2027년 1월)",
+          "author": "원미령 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 8,
+            "pid": "E000013995832",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "중급일본어ebs방송교재2027년1월"
+        },
+        {
+          "isbn": "귀가트이는영어ebs방송교재2027년1월",
+          "title": "귀가 트이는 영어 (EBS 방송교재 2027년 1월)",
+          "author": "이현석 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 9,
+            "pid": "E000013995798",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "귀가트이는영어ebs방송교재2027년1월"
+        },
+        {
+          "isbn": "해리포터와아즈카반의죄수harrypotterandtheprisonerofazkaban",
+          "title": "해리 포터와 아즈카반의 죄수: Harry Potter and the Prisoner of Azkaban",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 11,
+            "pid": "E000003043655",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와아즈카반의죄수harrypotterandtheprisonerofazkaban"
+        },
+        {
+          "isbn": "해리포터와비밀의방harrypotterandthechamberofsecrets",
+          "title": "해리 포터와 비밀의 방: Harry Potter and the Chamber of Secrets",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 12,
+            "pid": "E000003043654",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와비밀의방harrypotterandthechamberofsecrets"
+        },
+        {
+          "isbn": "easywritingebs방송교재2027년1월",
+          "title": "EASY WRITING (EBS 방송교재 2027년 1월)",
+          "author": "마스터유진 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 13,
+            "pid": "E000013995791",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "easywritingebs방송교재2027년1월"
+        },
+        {
+          "isbn": "해리포터와불의잔harrypotterandthegobletoffire",
+          "title": "해리 포터와 불의 잔: Harry Potter and the Goblet of Fire",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 15,
+            "pid": "E000003043656",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와불의잔harrypotterandthegobletoffire"
+        },
+        {
+          "isbn": "해리포터와혼혈왕자harrypotterandthehalfbloodprince",
+          "title": "해리 포터와 혼혈 왕자: Harry Potter and the Half-Blood Prince",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 16,
+            "pid": "E000003043645",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와혼혈왕자harrypotterandthehalfbloodprince"
+        },
+        {
+          "isbn": "해리포터와불사조기사단harrypotterandtheorderofthephoenix",
+          "title": "해리 포터와 불사조 기사단: Harry Potter and the Order of the Phoenix",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 17,
+            "pid": "E000003043644",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와불사조기사단harrypotterandtheorderofthephoenix"
+        },
+        {
+          "isbn": "중급중국어ebs방송교재2027년1월",
+          "title": "중급 중국어 (EBS 방송교재 2027년 1월)",
+          "author": "홍상욱 지음",
+          "pub": "EBS한국교육방송공사",
+          "kyobo_ebook": {
+            "t": 18,
+            "pid": "E000013995881",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "중급중국어ebs방송교재2027년1월"
+        },
+        {
+          "isbn": "해리포터와죽음의성물harrypotterandthedeathlyhallows",
+          "title": "해리 포터와 죽음의 성물: Harry Potter and the Deathly Hallows",
+          "author": "J.K. Rowling",
+          "pub": "Pottermore from J.K. Rowling",
+          "kyobo_ebook": {
+            "t": 19,
+            "pid": "E000003043646",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "해리포터와죽음의성물harrypotterandthedeathlyhallows"
+        },
+        {
           "isbn": "ebs라디오입이트이는영어2027년1월호",
           "title": "EBS 라디오 입이 트이는 영어 2027년 1월호",
           "author": "이현석 저",
@@ -20,35 +537,22 @@
             "t": 1,
             "pid": "207215180",
             "ship": "",
-            "p": 4
+            "p": 1
           },
           "hkey": "ebs라디오입이트이는영어2027년1월호"
         },
         {
-          "isbn": "해리포터와마법사의돌",
-          "title": "해리 포터와 마법사의 돌",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 2,
-            "pid": "129165291",
-            "ship": "",
-            "p": 1
-          },
-          "hkey": "해리포터와마법사의돌"
-        },
-        {
-          "isbn": "서늘한대화",
-          "title": "서늘한 대화",
-          "author": "정재승 저",
-          "pub": "어크로스",
+          "isbn": "ebs라디오귀가트이는영어2027년1월호",
+          "title": "EBS 라디오 귀가 트이는 영어 2027년 1월호",
+          "author": "이현석 저",
+          "pub": "동아출판",
           "yes24_ebook": {
             "t": 3,
-            "pid": "199519789",
+            "pid": "207215181",
             "ship": "",
-            "p": 5
+            "p": 6
           },
-          "hkey": "서늘한대화"
+          "hkey": "ebs라디오귀가트이는영어2027년1월호"
         },
         {
           "isbn": "ebs라디오powerenglish2027년1월호",
@@ -59,74 +563,22 @@
             "t": 4,
             "pid": "207215178",
             "ship": "",
-            "p": 20
+            "p": 4
           },
           "hkey": "ebs라디오powerenglish2027년1월호"
         },
         {
-          "isbn": "합본해리포터컴플리트컬렉션전7권",
-          "title": "[합본] 해리 포터 컴플리트 컬렉션 (전7권)",
+          "isbn": "해리포터와마법사의돌",
+          "title": "해리 포터와 마법사의 돌",
           "author": "J.K. 롤링 저",
           "pub": "Pottermore Publishing",
           "yes24_ebook": {
             "t": 5,
-            "pid": "129165288",
+            "pid": "129165291",
             "ship": "",
             "p": 2
           },
-          "hkey": "합본해리포터컴플리트컬렉션전7권"
-        },
-        {
-          "isbn": "ebs라디오귀가트이는영어2027년1월호",
-          "title": "EBS 라디오 귀가 트이는 영어 2027년 1월호",
-          "author": "이현석 저",
-          "pub": "동아출판",
-          "yes24_ebook": {
-            "t": 6,
-            "pid": "207215181",
-            "ship": "",
-            "p": null
-          },
-          "hkey": "ebs라디오귀가트이는영어2027년1월호"
-        },
-        {
-          "isbn": "해리포터와비밀의방",
-          "title": "해리 포터와 비밀의 방",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 7,
-            "pid": "129165313",
-            "ship": "",
-            "p": 3
-          },
-          "hkey": "해리포터와비밀의방"
-        },
-        {
-          "isbn": "매일성경개역개정2027년12월호마태복음120장",
-          "title": "매일성경[개역개정] 2027년 1-2월호(마태복음 1-20장)",
-          "author": "성서유니온선교회 편집부 저",
-          "pub": "성서유니온",
-          "yes24_ebook": {
-            "t": 8,
-            "pid": "204007754",
-            "ship": "",
-            "p": 13
-          },
-          "hkey": "매일성경개역개정2027년12월호마태복음120장"
-        },
-        {
-          "isbn": "싯다르타세계문학전집58",
-          "title": "싯다르타 - 세계문학전집 58",
-          "author": "헤르만 헤세 저",
-          "pub": "민음사",
-          "yes24_ebook": {
-            "t": 9,
-            "pid": "11932323",
-            "ship": "",
-            "p": 10
-          },
-          "hkey": "싯다르타세계문학전집58"
+          "hkey": "해리포터와마법사의돌"
         },
         {
           "isbn": "ebs라디오easyenglish2027년1월호",
@@ -134,12 +586,38 @@
           "author": "이보영 저",
           "pub": "동아출판",
           "yes24_ebook": {
-            "t": 10,
+            "t": 6,
             "pid": "207215177",
             "ship": "",
-            "p": null
+            "p": 10
           },
           "hkey": "ebs라디오easyenglish2027년1월호"
+        },
+        {
+          "isbn": "합본해리포터컴플리트컬렉션전7권",
+          "title": "[합본] 해리 포터 컴플리트 컬렉션 (전7권)",
+          "author": "J.K. 롤링 저",
+          "pub": "Pottermore Publishing",
+          "yes24_ebook": {
+            "t": 7,
+            "pid": "129165288",
+            "ship": "",
+            "p": 5
+          },
+          "hkey": "합본해리포터컴플리트컬렉션전7권"
+        },
+        {
+          "isbn": "해리포터와비밀의방",
+          "title": "해리 포터와 비밀의 방",
+          "author": "J.K. 롤링 저",
+          "pub": "Pottermore Publishing",
+          "yes24_ebook": {
+            "t": 8,
+            "pid": "129165313",
+            "ship": "",
+            "p": 7
+          },
+          "hkey": "해리포터와비밀의방"
         },
         {
           "isbn": "ebs라디오easywriting2027년1월호",
@@ -147,38 +625,12 @@
           "author": "마스터 유진 저",
           "pub": "동아출판",
           "yes24_ebook": {
-            "t": 11,
+            "t": 9,
             "pid": "207215182",
             "ship": "",
-            "p": 19
+            "p": 11
           },
           "hkey": "ebs라디오easywriting2027년1월호"
-        },
-        {
-          "isbn": "해리포터와불의잔",
-          "title": "해리 포터와 불의 잔",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 12,
-            "pid": "129165306",
-            "ship": "",
-            "p": 7
-          },
-          "hkey": "해리포터와불의잔"
-        },
-        {
-          "isbn": "듄1부",
-          "title": "듄 1부",
-          "author": "프랭크 허버트 저/김승욱 역",
-          "pub": "황금가지",
-          "yes24_ebook": {
-            "t": 13,
-            "pid": "38991799",
-            "ship": "",
-            "p": null
-          },
-          "hkey": "듄1부"
         },
         {
           "isbn": "듀얼브레인20",
@@ -186,116 +638,12 @@
           "author": "이선 몰릭 저/최동원 역",
           "pub": "상상스퀘어",
           "yes24_ebook": {
-            "t": 14,
+            "t": 10,
             "pid": "207302155",
             "ship": "",
-            "p": 18
+            "p": 14
           },
           "hkey": "듀얼브레인20"
-        },
-        {
-          "isbn": "해리포터와아즈카반의죄수",
-          "title": "해리 포터와 아즈카반의 죄수",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 15,
-            "pid": "129165319",
-            "ship": "",
-            "p": 6
-          },
-          "hkey": "해리포터와아즈카반의죄수"
-        },
-        {
-          "isbn": "마음의어휘력",
-          "title": "마음의 어휘력",
-          "author": "조아란, 권희, 이정윤 저",
-          "pub": "페이지2북스",
-          "yes24_ebook": {
-            "t": 16,
-            "pid": "196322100",
-            "ship": "",
-            "p": null
-          },
-          "hkey": "마음의어휘력"
-        },
-        {
-          "isbn": "프로젝트헤일메리",
-          "title": "프로젝트 헤일메리",
-          "author": "앤디 위어 저/강동혁 역",
-          "pub": "알에이치코리아(RHK)",
-          "yes24_ebook": {
-            "t": 17,
-            "pid": "101619655",
-            "ship": "",
-            "p": 8
-          },
-          "hkey": "프로젝트헤일메리"
-        },
-        {
-          "isbn": "공부의종말",
-          "title": "공부의 종말",
-          "author": "조민영, 로랑 알렉상드르, 올리비에 바보 저",
-          "pub": "부키",
-          "yes24_ebook": {
-            "t": 18,
-            "pid": "200690452",
-            "ship": "",
-            "p": 9
-          },
-          "hkey": "공부의종말"
-        },
-        {
-          "isbn": "ai신의탄생인간의종말",
-          "title": "AI, 신의 탄생 인간의 종말",
-          "author": "엘리에저 유드코스키, 네이트 소아레스 저/고영훈 역",
-          "pub": "상상스퀘어",
-          "yes24_ebook": {
-            "t": 19,
-            "pid": "184692277",
-            "ship": "",
-            "p": null
-          },
-          "hkey": "ai신의탄생인간의종말"
-        },
-        {
-          "isbn": "해리포터와불사조기사단",
-          "title": "해리 포터와 불사조 기사단",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 20,
-            "pid": "129165300",
-            "ship": "",
-            "p": 11
-          },
-          "hkey": "해리포터와불사조기사단"
-        },
-        {
-          "isbn": "가호",
-          "title": "가호",
-          "author": "무라카미 하루키 저/홍은주 역",
-          "pub": "문학동네",
-          "yes24_ebook": {
-            "t": 21,
-            "pid": "198064587",
-            "ship": "",
-            "p": null
-          },
-          "hkey": "가호"
-        },
-        {
-          "isbn": "해리포터와혼혈왕자",
-          "title": "해리 포터와 혼혈 왕자",
-          "author": "J.K. 롤링 저",
-          "pub": "Pottermore Publishing",
-          "yes24_ebook": {
-            "t": 22,
-            "pid": "129165339",
-            "ship": "",
-            "p": 21
-          },
-          "hkey": "해리포터와혼혈왕자"
         },
         {
           "isbn": "해리포터와죽음의성물",
@@ -303,25 +651,155 @@
           "author": "J.K. 롤링 저",
           "pub": "Pottermore Publishing",
           "yes24_ebook": {
-            "t": 23,
+            "t": 12,
             "pid": "129165332",
             "ship": "",
-            "p": 22
+            "p": 23
           },
           "hkey": "해리포터와죽음의성물"
         },
         {
-          "isbn": "한번안아봐도될까요",
-          "title": "한번 안아봐도 될까요",
-          "author": "원미옥",
-          "pub": "작가와",
+          "isbn": "질투수련",
+          "title": "질투 수련",
+          "author": "이예지 저",
+          "pub": "세미콜론",
           "yes24_ebook": {
-            "t": 24,
-            "pid": "207142934",
+            "t": 13,
+            "pid": "197666258",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "질투수련"
+        },
+        {
+          "isbn": "ebs라디오중급일본어2027년1월호",
+          "title": "EBS 라디오 중급 일본어 2027년 1월호",
+          "author": "원미령 저",
+          "pub": "동아출판",
+          "yes24_ebook": {
+            "t": 14,
+            "pid": "207215185",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "ebs라디오중급일본어2027년1월호"
+        },
+        {
+          "isbn": "해리포터와혼혈왕자",
+          "title": "해리 포터와 혼혈 왕자",
+          "author": "J.K. 롤링 저",
+          "pub": "Pottermore Publishing",
+          "yes24_ebook": {
+            "t": 16,
+            "pid": "129165339",
+            "ship": "",
+            "p": 22
+          },
+          "hkey": "해리포터와혼혈왕자"
+        },
+        {
+          "isbn": "해리포터와아즈카반의죄수",
+          "title": "해리 포터와 아즈카반의 죄수",
+          "author": "J.K. 롤링 저",
+          "pub": "Pottermore Publishing",
+          "yes24_ebook": {
+            "t": 17,
+            "pid": "129165319",
             "ship": "",
             "p": 15
           },
-          "hkey": "한번안아봐도될까요"
+          "hkey": "해리포터와아즈카반의죄수"
+        },
+        {
+          "isbn": "해리포터와불사조기사단",
+          "title": "해리 포터와 불사조 기사단",
+          "author": "J.K. 롤링 저",
+          "pub": "Pottermore Publishing",
+          "yes24_ebook": {
+            "t": 18,
+            "pid": "129165300",
+            "ship": "",
+            "p": 20
+          },
+          "hkey": "해리포터와불사조기사단"
+        },
+        {
+          "isbn": "듄1부",
+          "title": "듄 1부",
+          "author": "프랭크 허버트 저/김승욱 역",
+          "pub": "황금가지",
+          "yes24_ebook": {
+            "t": 19,
+            "pid": "38991799",
+            "ship": "",
+            "p": 13
+          },
+          "hkey": "듄1부"
+        },
+        {
+          "isbn": "ebs라디오중급중국어2027년1월호",
+          "title": "EBS 라디오 중급 중국어 2027년 1월호",
+          "author": "홍상욱 저",
+          "pub": "동아출판",
+          "yes24_ebook": {
+            "t": 20,
+            "pid": "207215188",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "ebs라디오중급중국어2027년1월호"
+        },
+        {
+          "isbn": "노르웨이의숲",
+          "title": "노르웨이의 숲",
+          "author": "무라카미 하루키 저/양억관 역",
+          "pub": "민음사",
+          "yes24_ebook": {
+            "t": 21,
+            "pid": "73782100",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "노르웨이의숲"
+        },
+        {
+          "isbn": "싯다르타세계문학전집58",
+          "title": "싯다르타 - 세계문학전집 58",
+          "author": "헤르만 헤세 저",
+          "pub": "민음사",
+          "yes24_ebook": {
+            "t": 22,
+            "pid": "11932323",
+            "ship": "",
+            "p": 9
+          },
+          "hkey": "싯다르타세계문학전집58"
+        },
+        {
+          "isbn": "이코노미스트2027세계대전망",
+          "title": "이코노미스트 2027 세계대전망",
+          "author": "영국 이코노미스트 저",
+          "pub": "한국경제신문",
+          "yes24_ebook": {
+            "t": 23,
+            "pid": "205939836",
+            "ship": "",
+            "p": null
+          },
+          "hkey": "이코노미스트2027세계대전망"
+        },
+        {
+          "isbn": "프로젝트헤일메리",
+          "title": "프로젝트 헤일메리",
+          "author": "앤디 위어 저/강동혁 역",
+          "pub": "알에이치코리아(RHK)",
+          "yes24_ebook": {
+            "t": 24,
+            "pid": "101619655",
+            "ship": "",
+            "p": 17
+          },
+          "hkey": "프로젝트헤일메리"
         }
       ]
     }
